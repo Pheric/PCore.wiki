@@ -43,7 +43,7 @@ public class MyNewCommand {
 
             Default: "§cThere is no usage information."
         */
-        usage = "&7Usage: /helloworld # Sends \"Hello, world!\" back to you.",
+        usage = "&7Usage: /sayhello # Sends \"Hello, world!\" back to you.",
 
         /*
             Sets whether the command is player-only (console cannot run it)
@@ -87,7 +87,7 @@ public class MyNewCommand {
         names = { "sayhello", "hello", "sh" },
         permission = "helloworld.sayhello",
         noPerms = "&cRunning the command failed: insufficient permission.",
-        usage = "&7Usage: /helloworld # Sends \"Hello, world!\" back to you.",
+        usage = "&7Usage: /sayhello # Sends \"Hello, world!\" back to you.",
         playerOnly = true
     }
     public void sayHello ( @Argument (dataType = Argument.Data.SENDER, nullable = false) Player sender ) {
