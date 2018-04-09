@@ -28,7 +28,7 @@ public class MyNewCommand {
             If they do not, they get a permission denied message.
 
             Default: "general.*"
-        /*
+        */
         permission = "helloworld.sayhello",
 
         /*
