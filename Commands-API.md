@@ -135,22 +135,21 @@ public enum JobsCommandMode {
 With this enum, we have created multiple modes, each with their own aliases, for this command. Now, let's see what our command function will look like:
 ```java
 public class JobsCommand {
-    @Command(names = {"jobs"},
-            usage = "/jobs <arg> &7# Run the main Jobs command")
+    @Command(names = {"jobs"}, usage = "/jobs <arg> &7# Run the main Jobs command")
     public void jobs(@Argument(dataType = Argument.Data.SENDER, nullable = false) Player sender,
                      @Argument(dataType = Argument.Data.ARGUMENT, nullable = false) JobsCommandMode mode,
                      @Argument(dataType = Argument.Data.ARGSLICE, nullable = true, argSliceStart = 1) String[] args) {
-            switch (mode) {
-                case LOADBAL:
-                    // Do stuff
-                    break;
-                case ACTIVE:
-                    // Do more stuff
-                    break;
-                case LIST:
-                    // Must I continue?
-                    break;
-          ...
+        switch (mode) {
+            case LOADBAL:
+                // Do stuff
+                break;
+            case ACTIVE:
+                // Do more stuff
+                break;
+            case LIST:
+                // Must I continue?
+                break;
+            ...
 ```
 What we want is a `JobsCommandMode` that is already chosen based on the player's input. We don't want to worry about capitalization, aliases, etc. We just want to handle commands. So, without further ado, let's see how we parse this mess:
 ```java
