@@ -91,8 +91,8 @@ We need to let Spigot know about our new commands. Let's start by registering th
 
 In your main class (or wherever you choose to register commands), you need to make a `CommandLoader` instance. This keeps track of all commands and handles loading commands. To load our hello command:
 ```java
-new CommandLoader().loadCommands(new MyNewCommand());```
-
+new CommandLoader().loadCommands(new MyNewCommand());
+```
 
 Now, what happens if you have a command that takes an argument of a type other than `CommandSender`, `Player`, `Integer`, `World`, or `String`? You'll need to write your own `ComplexArgumentParser`. Let's see how we do this for the `World` type:
 ```java
